@@ -18,9 +18,6 @@ Flutter developer from Tanta, Egypt. I build clean, fast mobile apps with smooth
 ### 🩸 Qatra
 Flutter app with dark mode, readings and statistics. [View repo](https://github.com/Youssefsherif0070/qatra)
 
-### 🕌 Zad
-Flutter app. [View repo](https://github.com/Youssefsherif0070/zad)
-
 ### 🍳 ChefAI
 AI-powered recipe app. [View repo](https://github.com/Youssefsherif0070/chef_ai)
 
