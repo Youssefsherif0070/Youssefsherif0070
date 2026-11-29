@@ -22,7 +22,7 @@ Flutter app with dark mode, readings and statistics. [View repo](https://github.
 AI-powered recipe app. [View repo](https://github.com/Youssefsherif0070/chef_ai)
 
 ### 📰 News App
-Flutter news reader with live API. [View repo](https://github.com/Youssefsherif0070/flutter-news)
+Flutter news reader with live API. [View repo](https://github.com/Youssefsherif0070/flutter-news-app)
 
 ## 🛠 Tech Stack
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
