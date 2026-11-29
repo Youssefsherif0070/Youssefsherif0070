@@ -29,11 +29,15 @@ News reader with live headlines, search, saved articles, dark mode and English /
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Provider](https://img.shields.io/badge/Provider-1E88E5?style=for-the-badge)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-4CAF50?style=for-the-badge)
+![GoRouter](https://img.shields.io/badge/GoRouter-02569B?style=for-the-badge)
+![Groq API](https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## Currently
-Building and polishing Flutter apps and learning more about app security.
+Building and polishing Flutter apps. Studying app security: secure storage, release signing and keeping API keys out of the code.
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/youssefsheriff0/)
+- [LinkedIn](https://www.linkedin.com/in/youssefsheriff0/)
+- Email: [ysherif2375@gmail.com](mailto:ysherif2375@gmail.com)
+- WhatsApp: [+20 102 982 0488](https://wa.me/201029820488)
