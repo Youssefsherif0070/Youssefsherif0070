@@ -1,4 +1,4 @@
-# Hi, I'm Youssef 👋
+# Hi, I'm Youssef 
 
 Flutter developer from Tanta, Egypt. I build clean, fast mobile apps with smooth UI, and I'm open to freelance projects.
 
@@ -7,11 +7,11 @@ Flutter developer from Tanta, Egypt. I build clean, fast mobile apps with smooth
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Youssefsherif0070&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-## 🚀 About Me
-- 📱 Flutter & Dart developer, Android and iOS
-- 🎓 Flutter trainee at NTI
-- 🎨 I care about UI, animation and details
-- 💼 Available for freelance work
+##  About Me
+-  Flutter & Dart developer, Android and iOS
+-  Flutter trainee at NTI
+-  I care about UI, animation and details
+-  Available for freelance work
 
 ## 📂 Projects
 
@@ -33,7 +33,7 @@ Flutter news reader with live API. [View repo](https://github.com/Youssefsherif0
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 🌱 Currently
+##  Currently
 Building and polishing Flutter apps and learning more about app security.
 
 ## 📫 Contact
