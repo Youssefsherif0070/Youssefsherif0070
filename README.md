@@ -12,7 +12,7 @@ Flutter developer from Tanta, Egypt. I build clean, fast mobile apps with smooth
 
 | | | |
 |:---:|:---:|:---:|
-| <a href="https://github.com/Youssefsherif0070/qatra"><img src="https://raw.githubusercontent.com/Youssefsherif0070/qatra/main/docs/screenshots/home.png" width="200"></a> | <a href="https://github.com/Youssefsherif0070/chef_ai"><img src="https://raw.githubusercontent.com/Youssefsherif0070/chef_ai/main/screenshots/home.jpeg" width="200"></a> | <a href="https://github.com/Youssefsherif0070/flutter-news-app"><img src="https://raw.githubusercontent.com/Youssefsherif0070/flutter-news-app/main/Screenshots/home.jpg" width="200"></a> |
+| <a href="https://github.com/Youssefsherif0070/qatra"><img src="https://raw.githubusercontent.com/Youssefsherif0070/qatra/main/docs/screenshots/home.jpeg" width="200"></a> | <a href="https://github.com/Youssefsherif0070/chef_ai"><img src="https://raw.githubusercontent.com/Youssefsherif0070/chef_ai/main/screenshots/home.jpeg" width="200"></a> | <a href="https://github.com/Youssefsherif0070/flutter-news-app"><img src="https://raw.githubusercontent.com/Youssefsherif0070/flutter-news-app/main/Screenshots/home.jpg" width="200"></a> |
 | **[Qatra](https://github.com/Youssefsherif0070/qatra)**<br/>Blood-sugar tracker with statistics, medication tracking, dark mode and a PDF report for your doctor | **[ChefAI](https://github.com/Youssefsherif0070/chef_ai)**<br/>AI cooking companion: recipes from what you already have in your kitchen | **[News App](https://github.com/Youssefsherif0070/flutter-news-app)**<br/>News reader with live headlines, search, saved articles, dark mode and English / Arabic support |
 | `Flutter` `Provider` `57 tests` | `Flutter` `go_router` `Groq API` | `Flutter` `GNews API` `RTL` |
 
