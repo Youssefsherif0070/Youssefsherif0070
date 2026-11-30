@@ -2,11 +2,17 @@
 
 Flutter developer from Tanta, Egypt. I build clean, fast mobile apps with smooth UI, and I'm open to freelance projects.
 
+## GitHub stats
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Youssefsherif0070&show_icons=true&theme=tokyonight&hide_border=true&hide=prs,issues,contribs" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Youssefsherif0070&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
 ## Projects
 
 | | | |
 |:---:|:---:|:---:|
-| <a href="https://github.com/Youssefsherif0070/qatra"><img src="https://raw.githubusercontent.com/Youssefsherif0070/qatra/main/docs/screenshots/dark-mode.png" width="200"></a> | <a href="https://github.com/Youssefsherif0070/chef_ai"><img src="https://raw.githubusercontent.com/Youssefsherif0070/chef_ai/main/screenshots/overview_dark.jpeg" width="200"></a> | <a href="https://github.com/Youssefsherif0070/flutter-news-app"><img src="https://raw.githubusercontent.com/Youssefsherif0070/flutter-news-app/main/Screenshots/home.jpg" width="200"></a> |
+| <a href="https://github.com/Youssefsherif0070/qatra"><img src="https://raw.githubusercontent.com/Youssefsherif0070/qatra/main/docs/screenshots/home.png" width="200"></a> | <a href="https://github.com/Youssefsherif0070/chef_ai"><img src="https://raw.githubusercontent.com/Youssefsherif0070/chef_ai/main/screenshots/home.jpeg" width="200"></a> | <a href="https://github.com/Youssefsherif0070/flutter-news-app"><img src="https://raw.githubusercontent.com/Youssefsherif0070/flutter-news-app/main/Screenshots/home.jpg" width="200"></a> |
 | **[Qatra](https://github.com/Youssefsherif0070/qatra)**<br/>Blood-sugar tracker with statistics, medication tracking, dark mode and a PDF report for your doctor | **[ChefAI](https://github.com/Youssefsherif0070/chef_ai)**<br/>AI cooking companion: recipes from what you already have in your kitchen | **[News App](https://github.com/Youssefsherif0070/flutter-news-app)**<br/>News reader with live headlines, search, saved articles, dark mode and English / Arabic support |
 | `Flutter` `Provider` `57 tests` | `Flutter` `go_router` `Groq API` | `Flutter` `GNews API` `RTL` |
 
@@ -28,12 +34,6 @@ Flutter developer from Tanta, Egypt. I build clean, fast mobile apps with smooth
 
 ## Currently
 Building and polishing Flutter apps. Studying app security: secure storage, release signing and keeping API keys out of the code.
-
-## GitHub stats
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Youssefsherif0070&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Youssefsherif0070&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
 ## Contact
 - [LinkedIn](https://www.linkedin.com/in/youssefsheriff0/)
