@@ -1,5 +1,5 @@
 
-# Hi, I'm Youssef 👋
+# Hi, I'm Youssef 
 
 ### Flutter Developer | Cross-Platform Mobile App Development
 
@@ -84,7 +84,7 @@ I turn ideas into functional applications, from designing user experiences to in
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <p align="center">
   <img height="165"
@@ -99,7 +99,7 @@ I turn ideas into functional applications, from designing user experiences to in
 
 ---
 
-## 🌱 Currently
+##  Currently
 
 - Building and improving Flutter applications
 - Exploring mobile application security
@@ -108,7 +108,7 @@ I turn ideas into functional applications, from designing user experiences to in
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 - **LinkedIn:** [Youssef Sherif](https://www.linkedin.com/in/youssefsheriff0/)
 - **Email:** [ysherif2375@gmail.com](mailto:ysherif2375@gmail.com)
