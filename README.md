@@ -31,70 +31,48 @@ I turn ideas into functional applications, from designing user experiences to in
 
 ---
 
+
 ## 🚀 Featured Projects
 
-### 🩸 Qatra — Diabetes Management App
-
-A health companion designed to help users track blood sugar readings, manage medications, and monitor their progress.
-
-- Blood glucose tracking and statistics
-- Medication management and reminders
-- PDF reports for doctor consultations
-- Dark mode support
-
-`Flutter` `Provider` `57 Tests`
-
-🔗 [View Repository](https://github.com/Youssefsherif0070/qatra)
-
-<p align="center">
-  <a href="https://github.com/Youssefsherif0070/qatra">
-    <img src="https://raw.githubusercontent.com/Youssefsherif0070/qatra/main/docs/screenshots/home.jpeg" width="250" alt="Qatra App Screenshot"/>
-  </a>
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/Youssefsherif0070/qatra">
+<img src="https://raw.githubusercontent.com/Youssefsherif0070/qatra/main/docs/screenshots/home.jpeg" width="100%" alt="Qatra"/>
+</a>
+<h3>🩸 Qatra</h3>
+<p>Diabetes management app with glucose tracking, medication reminders, statistics and PDF reports.</p>
+<p>
+<code>Flutter</code> <code>Provider</code>
 </p>
+<a href="https://github.com/Youssefsherif0070/qatra">View Repository →</a>
+</td>
 
----
-
-### 🍳 ChefAI — AI Cooking Assistant
-
-An AI-powered cooking companion that helps users discover recipes based on ingredients they already have.
-
-- AI-powered recipe suggestions
-- Recipe details and instructions
-- Arabic and English support
-- Light and dark themes
-
-`Flutter` `GoRouter` `Groq API`
-
-🔗 [View Repository](https://github.com/Youssefsherif0070/chef_ai)
-
-<p align="center">
-  <a href="https://github.com/Youssefsherif0070/chef_ai">
-    <img src="https://raw.githubusercontent.com/Youssefsherif0070/chef_ai/main/screenshots/home.jpeg" width="250" alt="ChefAI App Screenshot"/>
-  </a>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/Youssefsherif0070/chef_ai">
+<img src="https://raw.githubusercontent.com/Youssefsherif0070/chef_ai/main/screenshots/home.jpeg" width="100%" alt="ChefAI"/>
+</a>
+<h3>🍳 ChefAI</h3>
+<p>AI cooking assistant that suggests recipes based on ingredients you already have.</p>
+<p>
+<code>Flutter</code> <code>GoRouter</code> <code>Groq API</code>
 </p>
+<a href="https://github.com/Youssefsherif0070/chef_ai">View Repository →</a>
+</td>
 
----
-
-### 📰 News App — News Reader
-
-A multilingual news application that makes following the latest headlines simple and convenient.
-
-- Live news headlines
-- Search and saved articles
-- Arabic and English support
-- Dark mode
-
-`Flutter` `GNews API` `RTL`
-
-🔗 [View Repository](https://github.com/Youssefsherif0070/flutter-news-app)
-
-<p align="center">
-  <a href="https://github.com/Youssefsherif0070/flutter-news-app">
-    <img src="https://raw.githubusercontent.com/Youssefsherif0070/flutter-news-app/main/Screenshots/home.jpg" width="250" alt="News App Screenshot"/>
-  </a>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/Youssefsherif0070/flutter-news-app">
+<img src="https://raw.githubusercontent.com/Youssefsherif0070/flutter-news-app/main/Screenshots/home.jpg" width="100%" alt="News App"/>
+</a>
+<h3>📰 News App</h3>
+<p>Multilingual news reader with live headlines, search, saved articles and dark mode.</p>
+<p>
+<code>Flutter</code> <code>GNews API</code> <code>RTL</code>
 </p>
-
----
+<a href="https://github.com/Youssefsherif0070/flutter-news-app">View Repository →</a>
+</td>
+</tr>
+</table>
 
 ## 👨‍💻 About Me
 
